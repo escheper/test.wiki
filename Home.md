@@ -22,6 +22,15 @@ _Nederland_
 ***
 
 Run the shell script.
-`Doe iets.`
+```python
+#-------------------------------------------------------------------------------
+def dbg(s: str,br=True):
+  if DBG.debugToScreen():
+    if DBG.debugAsHtml():
+      from py.msg import msg
+      msg(s,br)
+    else:
+      print(s)
+```
 # Users guide
 # FAQ
