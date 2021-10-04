@@ -22,6 +22,9 @@ _Nederland_
 ***
 
 Run the shell script.
+
+Dit is Python code.
+
 ```python
 #-------------------------------------------------------------------------------
 def dbg(s: str,br=True):
